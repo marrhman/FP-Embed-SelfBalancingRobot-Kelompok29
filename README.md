@@ -955,7 +955,7 @@ void loop() {
 3. **Tahap 3 — Uji Hardware Awal (`01_test_hardware_awal.ino`, Orang 3):** Cek deteksi I2C MPU6050 (`0x68`), verifikasi sumbu miring (`X`/`Y`), dan uji arah putar motor kiri & kanan lewat Serial Monitor (`115200 baud`).
 4. **Tahap 4 — Integrasi & Tuning PID (`02_self_balancing_robot.ino`, Ber-3):** Sesuaikan 4 flag orientasi di atas kode, upload ke ESP32-S3, konek HP ke `SelfBalanceBot_AP` → `http://192.168.4.1`, set **Setpoint Offset**, lalu *tuning* bertahap $K_p \rightarrow K_d \rightarrow K_i$ dan simpan ke Flash ESP32-S3.
 5. **Tahap 5 — Pengujian Lintasan:** Uji berdiri mandiri tanpa penyangga di titik *start*, maju lurus ke Checkpoint 1, melewati kelokan ke Checkpoint 2, hingga mencapai Checkpoint 3.
-
+<!--
 ## 11. Hasil Pengujian dan Analisis
 
 *(Diisi setelah pengujian aktual dilakukan)*
@@ -1000,7 +1000,7 @@ void loop() {
 | Pembacaan IMU tidak stabil | [Hasil pemeriksaan] | [Solusi aktual] |
 | ESP32-S3 mengalami restart | [Hasil pemeriksaan] | [Solusi aktual] |
 | Robot sulit berbelok | [Hasil pemeriksaan] | [Solusi aktual] |
-
+-->
 ## 12. Troubleshooting dan Reproducibility Notes
 
 | Gejala | Pemeriksaan |
