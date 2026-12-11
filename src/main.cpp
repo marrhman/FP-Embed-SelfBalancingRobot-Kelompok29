@@ -30,6 +30,11 @@ const unsigned long WIFI_RECONNECT_INTERVAL = 10000;
 // ============================================================
 
 #define MPU_ADDR 0x68
+#define MPU_REG_WHO_AM_I 0x75
+#define MPU_REG_PWR_MGMT_1 0x6B
+#define MPU_REG_CONFIG 0x1A
+#define MPU_REG_GYRO_CONFIG 0x1B
+#define MPU_REG_ACCEL_CONFIG 0x1C
 
 constexpr int PIN_SDA = 21;
 constexpr int PIN_SCL = 20;
@@ -240,9 +245,9 @@ bool updateIMU(float dt)
     float az = azRaw / ACCEL_SCALE;
 
     accelAngle = atan2(
-        ax,
-        sqrt(ay * ay + az * az)
-    ) * 180.0f / PI;
+                     ax,
+                     sqrt(ay * ay + az * az)) *
+                 180.0f / PI;
 
     gyroRate = (gyRaw - gyroBiasY) / GYRO_SCALE;
 
@@ -255,7 +260,7 @@ bool updateIMU(float dt)
     {
         filteredAngle =
             FILTER_ALPHA *
-            (filteredAngle + gyroRate * dt) +
+                (filteredAngle + gyroRate * dt) +
             (1.0f - FILTER_ALPHA) * accelAngle;
     }
 
@@ -1313,7 +1318,6 @@ void loop()
             pidOutput,
             currentLeftPWM,
             currentRightPWM,
-            robotArmed ? "ARMED" : "DISARMED"
-        );
+            robotArmed ? "ARMED" : "DISARMED");
     }
 }
