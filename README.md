@@ -1,4 +1,10 @@
 # Self-Balancing Robot
+<p align="center">
+  <img src="<img width="5712" height="4284" alt="image" src="https://github.com/user-attachments/assets/4247e245-6acf-462d-9be3-63f15792d124" />
+" alt="Header Self-Balancing Robot" width="100%">
+</p>
+
+# Self-Balancing Robot
 
 **Final Project Praktikum Sistem Tertanam 2026/2027**
 
